@@ -5,13 +5,13 @@
 class Angler < Formula
   desc "The official CLI for Lake of Tears — cast queries, launch clusters, inspect catalogs, and reel in data"
   homepage "https://thelakeoftears.com"
-  version "0.2.31"
+  version "0.2.32"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.31/angler_0.2.31_darwin_amd64.tar.gz"
-      sha256 "3fe9ee445841d63d9c957a166b18dee51263c8e7a207f6f7050888c04216ea74"
+      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.32/angler_0.2.32_darwin_amd64.tar.gz"
+      sha256 "09629768d9f23486a69834a3f77509c6b219d4a9c1b559cdd16e53ed30cf24b0"
 
       define_method(:install) do
         bin.install "angler"
@@ -19,8 +19,8 @@ class Angler < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.31/angler_0.2.31_darwin_arm64.tar.gz"
-      sha256 "8cca86a2df45b7363079e156d64d8ad73d6b0cc3d15e73c3801f936b44df9154"
+      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.32/angler_0.2.32_darwin_arm64.tar.gz"
+      sha256 "5d5a63753e4eea72b0e974b28c59d2227bff0b636b60cffa3252b20ae35726e7"
 
       define_method(:install) do
         bin.install "angler"
@@ -31,16 +31,16 @@ class Angler < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.31/angler_0.2.31_linux_amd64.tar.gz"
-      sha256 "9f80e31289153fa6df187115ad52c29460a793cbe8bd8b93da9e114b78d7041e"
+      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.32/angler_0.2.32_linux_amd64.tar.gz"
+      sha256 "48d56328fd7a7cb0d157141fa12aa6062ba4915479342fc1715a7d5409514a79"
       define_method(:install) do
         bin.install "angler"
         generate_completions_from_executable(bin/"angler", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.31/angler_0.2.31_linux_arm64.tar.gz"
-      sha256 "e6eecbb82d53753547b88da670b58365098fa09ab3a06b33c612fb891f14552c"
+      url "https://github.com/Lake-of-Tears/angler/releases/download/v0.2.32/angler_0.2.32_linux_arm64.tar.gz"
+      sha256 "67dabad7b3b3ff0b72474160f892b4470b6f736f927c39363ecf48c5a8185797"
       define_method(:install) do
         bin.install "angler"
         generate_completions_from_executable(bin/"angler", "completion")
